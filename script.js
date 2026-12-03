@@ -111,7 +111,7 @@ const anggotaKelas = [
   { no: '29', nama: 'Silfi Rizky Fadililllah', role: 'Anggota', ig: '@silfi.rizky', ttl: 'Malang, 30 Maret 2010', umur: '16 Tahun', alamat: 'Sentong, Kab. Malang', foto: 'foto/29.jpeg' },
   { no: '30', nama: 'Stevano Viananda', role: 'Ketua Kelas', ig: '@stevano.viananda', ttl: 'Malang, 16 Januari 2010', umur: '18 Tahun', alamat: 'Rembun, Kab. Malang', foto: 'foto/30.jpeg' },
   { no: '31', nama: 'Taufik Hidayat', role: 'Anggota', ig: '@taufik.hidayat', ttl: 'Malang, 29 April 2009', umur: '17 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'foto/31.jpeg' },
-  { no: '32', nama: 'Tria Safitri', role: 'Anggota', ig: '@tria.safitri', ttl: 'Malang, 09 OKktober 2009', umur: '17 Tahun', alamat: 'Tirtoyudo, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Tria' },
+  { no: '32', nama: 'Tria Safitri', role: 'Anggota', ig: '@tria.safitri', ttl: 'Malang, 09 OKktober 2009', umur: '17 Tahun', alamat: 'Tirtoyudo, Kab. Malang', foto: 'foto/32.jpeg' },
   { no: '33', nama: 'Wildan Pramada', role: 'Anggota', ig: '@wildan.pramada', ttl: 'Malang, 16 Juli 2009', umur: '17 Tahun', alamat: 'Ampelgading, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=WildanPramada' },
   { no: '34', nama: 'Yunita Kumala Wangi', role: 'Anggota', ig: '@yunita.kumala', ttl: 'Malang, 10 Juni 2010', umur: '16 Tahun', alamat: 'Tirtoyudo, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Yunita' },
   { no: '35', nama: 'Zaskia Cecilia', role: 'Sekertaris 2', ig: '@zaskia.cecilia', ttl: 'Malang, 15 Januari 2010', umur: '16 Tahun', alamat: 'Klepu, Kab. Malang', foto: 'foto/35.jpeg' }
