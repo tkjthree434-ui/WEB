@@ -598,6 +598,75 @@ body {
   margin-top: 2px;
 }
 
+/* ==================== WALI KELAS CARD ==================== */
+.walas-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 42px;
+}
+
+.walas-card {
+  width: 100%;
+  max-width: 340px;
+  padding: 24px 20px;
+  text-align: center;
+  cursor: pointer;
+  border: 1.5px solid rgba(56, 189, 248, 0.5);
+  background: linear-gradient(160deg, rgba(14, 165, 233, 0.14), rgba(10, 18, 38, 0.85));
+  box-shadow: 0 0 30px rgba(14, 165, 233, 0.18);
+  position: relative;
+}
+
+.walas-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--blue-primary);
+  box-shadow: 0 12px 40px rgba(56, 189, 248, 0.32);
+}
+
+.walas-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--blue-neon), var(--blue-deep));
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+  box-shadow: 0 0 14px rgba(14, 165, 233, 0.45);
+}
+
+.walas-avatar {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, #38bdf8, #818cf8, #2563eb);
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.walas-card:hover .walas-avatar {
+  transform: scale(1.05);
+}
+
+.walas-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #0f172a;
+}
+
+.walas-card h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
 /* ==================== 35 ANGGOTA KELAS SECTION ==================== */
 .members-toolbar {
   display: flex;
@@ -655,6 +724,7 @@ body {
   text-align: center;
   position: relative;
   overflow: hidden;
+  cursor: pointer;
 }
 
 .member-card:hover {
@@ -682,6 +752,12 @@ body {
   padding: 3px;
   background: linear-gradient(135deg, var(--blue-primary), var(--blue-deep));
   box-shadow: 0 0 18px rgba(56, 189, 248, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.member-card:hover .member-avatar {
+  transform: scale(1.07);
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.65);
 }
 
 .member-avatar img {
@@ -712,6 +788,100 @@ body {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   color: var(--text-muted);
+}
+
+.click-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  font-size: 0.68rem;
+  color: var(--blue-primary);
+  opacity: 0.85;
+}
+
+/* ==================== MODAL DATA DIRI PROFIL ==================== */
+.profile-modal-box {
+  max-width: 430px;
+  padding: 30px 26px;
+}
+
+.profile-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--blue-primary);
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.profile-modal-avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, var(--blue-primary), var(--blue-deep));
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.45);
+}
+
+.profile-modal-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #0f172a;
+}
+
+.profile-role-text {
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.profile-bio-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.bio-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+.bio-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(56, 189, 248, 0.15);
+  color: var(--blue-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bio-text span {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.bio-text strong {
+  font-size: 0.92rem;
+  color: var(--text-main);
+  font-weight: 600;
 }
 
 /* ==================== TABS SECTION ==================== */
@@ -972,6 +1142,11 @@ body {
   justify-content: center;
   color: var(--text-muted);
   cursor: pointer;
+}
+
+.modal-close:hover {
+  color: #ffffff;
+  border-color: var(--blue-primary);
 }
 
 .modal-image-wrapper {
