@@ -61,43 +61,60 @@ function typeEffect() {
 
 document.addEventListener('DOMContentLoaded', typeEffect);
 
-// ==================== 3. DATA & RENDER 35 ANGGOTA KELAS ====================
+// ==================== 3. DATA WALI KELAS & 35 ANGGOTA KELAS ====================
+// Edit data Wali Kelas di bawah ini:
+const dataWalas = {
+  no: 'WALI KELAS',
+  nama: 'Bapak/Ibu Wali Kelas, S.Kom',
+  role: 'Wali Kelas TKJ THREE',
+  ig: '@walas.tkj3',
+  ttl: 'Malang, 12 Mei 1988',
+  umur: '38 Tahun',
+  alamat: 'Dampit, Kabupaten Malang',
+  foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=WaliKelasTKJ3'
+};
+
+// Sinkronkan tampilan kartu Wali Kelas di halaman utama
+document.getElementById('walas-img').src = dataWalas.foto;
+document.getElementById('walas-name').textContent = dataWalas.nama;
+
+// Edit data diri (ttl, umur, alamat) masing-masing anggota di bawah ini:
 const anggotaKelas = [
-  { no: '01', nama: 'Afgan Franico', role: 'Anggota', ig: '@afgan.tkj3', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Afgan' },
-  { no: '02', nama: 'Alensa Anggi', role: 'Anggota', ig: '@alensa.anggi', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Alensa' },
-  { no: '03', nama: 'Alvian Axxela Pratama', role: 'Anggota', ig: '@alvian.axxela', foto: 'foto/3.jpeg' },
-  { no: '04', nama: 'Anggun Riska Umami', role: 'Anggota', ig: '@anggun.riska', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Anggun' },
-  { no: '05', nama: 'Aurel Amelia S', role: 'Anggota', ig: '@aurel.amelia', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Aurel' },
-  { no: '06', nama: 'Bunga Putri Anjani', role: 'Anggota', ig: '@bunga.putri', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Bunga' },
-  { no: '07', nama: 'Deffin Aqsho Fi', role: 'Anggota', ig: '@deffin.aqsho', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Deffin' },
-  { no: '08', nama: 'Defina Aulia', role: 'Anggota', ig: '@defina.aulia', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Defina' },
-  { no: '09', nama: 'Evelyn Rivela M', role: 'Anggota', ig: '@evelyn.rivela', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Evelyn' },
-  { no: '10', nama: 'Fathur Rozi', role: 'Anggota', ig: '@fathur.rozi', foto: 'foto/10.jpeg' },
-  { no: '11', nama: 'Frandanita Shifa Aulia', role: 'Anggota', ig: '@frandanita.shifa', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Frandanita' },
-  { no: '12', nama: 'Gizela Pradita', role: 'Anggota', ig: '@gizela.pradita', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Gizela' },
-  { no: '13', nama: 'Hafiz Zainul Akbar', role: 'Anggota', ig: '@hafiz.zainul', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Hafiz' },
-  { no: '14', nama: 'M. Wildan', role: 'Wakil Ketua', ig: '@m.wildan', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=MWildan' },
-  { no: '15', nama: 'Melfin Haikal', role: 'Anggota', ig: '@melfin.haikal', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Melfin' },
-  { no: '16', nama: 'Moch Denis Nur', role: 'Anggota', ig: '@moch.denis', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Denis' },
-  { no: '17', nama: 'M. Cassanova', role: 'Anggota', ig: '@m.cassanova', foto: 'foto/17.jpeg' },
-  { no: '18', nama: 'M. Seril Rosdiono', role: 'Anggota', ig: '@m.seril', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Seril' },
-  { no: '19', nama: 'Nadin Laura Andini', role: 'Anggota', ig: '@nadin.laura', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Nadin' },
-  { no: '20', nama: 'Nia Rosada', role: 'Anggota', ig: '@nia.rosada', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Nia' },
-  { no: '21', nama: 'Nisa Ulkarima', role: 'Anggota', ig: '@nisa.ulkarima', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Nisa' },
-  { no: '22', nama: 'Putri Ayunda Asti', role: 'Anggota', ig: '@putri.ayunda', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=PutriAyunda' },
-  { no: '23', nama: 'Rani Rahmadhani', role: 'Anggota', ig: '@rani.rahmadhani', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Rani' },
-  { no: '24', nama: 'Reihan Wahyu Aditya P', role: 'Anggota', ig: '@reihan.wahyu', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Reihan' },
-  { no: '25', nama: 'Riska Nastiti', role: 'Anggota', ig: '@riska.nastiti', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Riska' },
-  { no: '26', nama: 'Sebia Zar Afriasa', role: 'Anggota', ig: '@sebia.zar', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Sebia' },
-  { no: '27', nama: 'Septyan Bayu R', role: 'Anggota', ig: '@septyan.bayu', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Septyan' },
-  { no: '28', nama: 'Serin nadia afrilia', role: 'Anggota', ig: '@serin.nadia', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Serin' },
-  { no: '29', nama: 'Silfi Rizky Fadililllah', role: 'Anggota', ig: '@silfi.rizky', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Silfi' },
-  { no: '30', nama: 'Stevano Viananda', role: 'Ketua Kelas', ig: '@stevano.viananda', foto: 'foto/30.jpeg' },
-  { no: '31', nama: 'Taufik Hidayat', role: 'Anggota', ig: '@taufik.hidayat', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Taufik' },
-  { no: '32', nama: 'Tria Safitri', role: 'Anggota', ig: '@tria.safitri', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Tria' },
-  { no: '33', nama: 'Wildan Pramada', role: 'Anggota', ig: '@wildan.pramada', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=WildanPramada' },
-  { no: '34', nama: 'Yunita Kumala Wangi', role: 'Anggota', ig: '@yunita.kumala', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Yunita' },
-  { no: '35', nama: 'Zaskia Cecilia', role: 'Anggota', ig: '@zaskia.cecilia', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Zaskia' }
+  { no: '01', nama: 'Afgan Franico', role: 'Anggota', ig: '@afgan.tkj3', ttl: 'Malang, 10 Januari 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Afgan' },
+  { no: '02', nama: 'Alensa Anggi', role: 'Anggota', ig: '@alensa.anggi', ttl: 'Malang, 14 Februari 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Alensa' },
+  { no: '03', nama: 'Alvian Axxela Pratama', role: 'Anggota', ig: '@alvian.axxela', ttl: 'Malang, 22 Maret 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'foto/3.jpeg' },
+  { no: '04', nama: 'Anggun Riska Umami', role: 'Anggota', ig: '@anggun.riska', ttl: 'Malang, 05 April 2008', umur: '18 Tahun', alamat: 'Tirtoyudo, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Anggun' },
+  { no: '05', nama: 'Aurel Amelia S', role: 'Anggota', ig: '@aurel.amelia', ttl: 'Malang, 18 Mei 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Aurel' },
+  { no: '06', nama: 'Bunga Putri Anjani', role: 'Anggota', ig: '@bunga.putri', ttl: 'Malang, 29 Juni 2008', umur: '18 Tahun', alamat: 'Ampelgading, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Bunga' },
+  { no: '07', nama: 'Deffin Aqsho Fi', role: 'Anggota', ig: '@deffin.aqsho', ttl: 'Malang, 11 Juli 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Deffin' },
+  { no: '08', nama: 'Defina Aulia', role: 'Anggota', ig: '@defina.aulia', ttl: 'Malang, 19 Agustus 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Defina' },
+  { no: '09', nama: 'Evelyn Rivela M', role: 'Anggota', ig: '@evelyn.rivela', ttl: 'Malang, 03 September 2008', umur: '18 Tahun', alamat: 'Sumbermanjing, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Evelyn' },
+  { no: '10', nama: 'Fathur Rozi', role: 'Anggota', ig: '@fathur.rozi', ttl: 'Malang, 25 Oktober 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'foto/10.jpeg' },
+  { no: '11', nama: 'Frandanita Shifa Aulia', role: 'Anggota', ig: '@frandanita.shifa', ttl: 'Malang, 08 November 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Frandanita' },
+  { no: '12', nama: 'Gizela Pradita', role: 'Anggota', ig: '@gizela.pradita', ttl: 'Malang, 17 Desember 2008', umur: '17 Tahun', alamat: 'Tirtoyudo, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Gizela' },
+  { no: '13', nama: 'Hafiz Zainul Akbar', role: 'Anggota', ig: '@hafiz.zainul', ttl: 'Malang, 04 Januari 2009', umur: '17 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Hafiz' },
+  { no: '14', nama: 'M. Wildan', role: 'Wakil Ketua', ig: '@m.wildan', ttl: 'Malang, 15 Februari 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=MWildan' },
+  { no: '15', nama: 'Melfin Haikal', role: 'Anggota', ig: '@melfin.haikal', ttl: 'Malang, 21 Maret 2008', umur: '18 Tahun', alamat: 'Ampelgading, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Melfin' },
+  { no: '16', nama: 'Moch Denis Nur', role: 'Anggota', ig: '@moch.denis', ttl: 'Malang, 09 April 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Denis' },
+  { no: '17', nama: 'M. Cassanova', role: 'Anggota', ig: '@m.cassanova', ttl: 'Malang, 30 Mei 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'foto/17.jpeg' },
+  { no: '18', nama: 'M. Seril Rosdiono', role: 'Anggota', ig: '@m.seril', ttl: 'Malang, 12 Juni 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Seril' },
+  { no: '19', nama: 'Nadin Laura Andini', role: 'Anggota', ig: '@nadin.laura', ttl: 'Malang, 27 Juli 2008', umur: '18 Tahun', alamat: 'Tirtoyudo, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Nadin' },
+  { no: '20', nama: 'Nia Rosada', role: 'Anggota', ig: '@nia.rosada', ttl: 'Malang, 06 Agustus 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Nia' },
+  { no: '21', nama: 'Nisa Ulkarima', role: 'Anggota', ig: '@nisa.ulkarima', ttl: 'Malang, 14 September 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Nisa' },
+  { no: '22', nama: 'Putri Ayunda Asti', role: 'Anggota', ig: '@putri.ayunda', ttl: 'Malang, 23 Oktober 2008', umur: '18 Tahun', alamat: 'Sumbermanjing, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=PutriAyunda' },
+  { no: '23', nama: 'Rani Rahmadhani', role: 'Anggota', ig: '@rani.rahmadhani', ttl: 'Malang, 02 November 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Rani' },
+  { no: '24', nama: 'Reihan Wahyu Aditya P', role: 'Anggota', ig: '@reihan.wahyu', ttl: 'Malang, 18 Desember 2008', umur: '17 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Reihan' },
+  { no: '25', nama: 'Riska Nastiti', role: 'Anggota', ig: '@riska.nastiti', ttl: 'Malang, 07 Januari 2009', umur: '17 Tahun', alamat: 'Tirtoyudo, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Riska' },
+  { no: '26', nama: 'Sebia Zar Afriasa', role: 'Anggota', ig: '@sebia.zar', ttl: 'Malang, 20 Februari 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Sebia' },
+  { no: '27', nama: 'Septyan Bayu R', role: 'Anggota', ig: '@septyan.bayu', ttl: 'Malang, 16 Maret 2008', umur: '18 Tahun', alamat: 'Ampelgading, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Septyan' },
+  { no: '28', nama: 'Serin nadia afrilia', role: 'Anggota', ig: '@serin.nadia', ttl: 'Malang, 28 April 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Serin' },
+  { no: '29', nama: 'Silfi Rizky Fadililllah', role: 'Anggota', ig: '@silfi.rizky', ttl: 'Malang, 13 Mei 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Silfi' },
+  { no: '30', nama: 'Stevano Viananda', role: 'Ketua Kelas', ig: '@stevano.viananda', ttl: 'Malang, 24 Juni 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'foto/30.jpeg' },
+  { no: '31', nama: 'Taufik Hidayat', role: 'Anggota', ig: '@taufik.hidayat', ttl: 'Malang, 09 Juli 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Taufik' },
+  { no: '32', nama: 'Tria Safitri', role: 'Anggota', ig: '@tria.safitri', ttl: 'Malang, 19 Agustus 2008', umur: '18 Tahun', alamat: 'Tirtoyudo, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Tria' },
+  { no: '33', nama: 'Wildan Pramada', role: 'Anggota', ig: '@wildan.pramada', ttl: 'Malang, 01 September 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=WildanPramada' },
+  { no: '34', nama: 'Yunita Kumala Wangi', role: 'Anggota', ig: '@yunita.kumala', ttl: 'Malang, 11 Oktober 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Yunita' },
+  { no: '35', nama: 'Zaskia Cecilia', role: 'Anggota', ig: '@zaskia.cecilia', ttl: 'Malang, 29 November 2008', umur: '18 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Zaskia' }
 ];
 
 const membersGrid = document.getElementById('members-grid');
@@ -120,6 +137,8 @@ function renderMembers(list) {
       <span class="member-role">${anggota.role}</span>
       <span class="member-ig">${anggota.ig}</span>
     `;
+    // Klik kartu / foto anggota membuka modal biodata
+    card.addEventListener('click', () => openProfileModal(anggota));
     membersGrid.appendChild(card);
   });
 }
@@ -223,7 +242,37 @@ function closeModalDirect() {
   modal.classList.remove('open');
 }
 
-// ==================== 7. FORM KONTAK ====================
+// ==================== 7. MODAL DATA DIRI ANGGOTA & WALI KELAS ====================
+const profileModal = document.getElementById('profile-modal');
+
+function openProfileModal(person) {
+  document.getElementById('profile-number').textContent =
+    person.no === 'WALI KELAS' ? 'WALI KELAS' : `#${person.no}`;
+  document.getElementById('profile-img').src = person.foto;
+  document.getElementById('profile-name').textContent = person.nama;
+  document.getElementById('profile-role').textContent = person.role;
+  document.getElementById('profile-ttl').textContent = person.ttl || '-';
+  document.getElementById('profile-umur').textContent = person.umur || '-';
+  document.getElementById('profile-alamat').textContent = person.alamat || '-';
+  document.getElementById('profile-ig').textContent = person.ig || '-';
+  profileModal.classList.add('open');
+}
+
+function openWalasModal() {
+  openProfileModal(dataWalas);
+}
+
+function closeProfileModal(event) {
+  if (event.target === profileModal) {
+    profileModal.classList.remove('open');
+  }
+}
+
+function closeProfileModalDirect() {
+  profileModal.classList.remove('open');
+}
+
+// ==================== 8. FORM KONTAK ====================
 const contactForm = document.getElementById('contact-form');
 const feedbackEl = document.getElementById('form-feedback');
 
