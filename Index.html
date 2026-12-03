@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TKJ THREE - Kelas Solid | Space Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Latar Belakang Luar Angkasa -->
+  <div class="space-bg">
+    <div class="nebula-top"></div>
+    <div class="nebula-bottom"></div>
+    <div class="cyber-grid"></div>
+    <div id="stars-container"></div>
+    <div id="meteors-container"></div>
+  </div>
+
+  <!-- Floating Navbar -->
+  <nav class="floating-nav">
+    <a href="#home" class="nav-brand">
+      <div class="brand-icon">
+        <i data-lucide="terminal" width="18" height="18"></i>
+      </div>
+      <span>TKJ<span class="text-accent">3</span></span>
+    </a>
+
+    <div class="nav-links">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About Me</a>
+      <a href="#anggota" class="nav-link" data-section="anggota">Anggota (35)</a>
+      <a href="#kelas" class="nav-link" data-section="kelas">Kelas TKJ THREE</a>
+      <a href="#kontak" class="nav-link" data-section="kontak">Kontak</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero-section container">
+    <div class="hero-content reveal">
+      <div class="badge-glow">
+        <span class="pulse-dot"></span>
+        <span>NETWORK ENGINEERING • 35 CREW MEMBERS</span>
+      </div>
+
+      <h1 class="hero-title">
+        SELAMAT DATANG DI<br />
+        <span class="typewriter-wrapper">
+          <span id="typewriter-text" class="gradient-text"></span><span class="cursor">|</span>
+        </span>
+      </h1>
+
+      <p class="hero-desc">
+        Menjelajahi semesta teknologi, merangkai infrastruktur jaringan, dan membangun solidaritas tanpa batas bersama 35 awak kapal TKJ THREE. Satu frekuensi, satu tujuan.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#anggota" class="btn btn-primary">
+          <i data-lucide="users" width="18" height="18"></i>
+          Lihat 35 Anggota
+        </a>
+        <a href="#kelas" class="btn btn-secondary">
+          Prestasi & Galeri
+          <i data-lucide="chevron-right" width="18" height="18"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Ilustrasi Orbit Planet & Satelit -->
+    <div class="hero-visual reveal">
+      <div class="orbit-container">
+        <div class="orbit-ring ring-outer">
+          <div class="satellite sat-1"><i data-lucide="wifi" width="16" height="16"></i></div>
+        </div>
+        <div class="orbit-ring ring-inner">
+          <div class="satellite sat-2"><i data-lucide="server" width="16" height="16"></i></div>
+        </div>
+        <div class="planet-core">
+          <i data-lucide="globe" width="64" height="64" class="planet-icon"></i>
+          <span class="planet-label">TKJ-03</span>
+          <span class="planet-sub">192.168.3.35</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION & FOTO BERSAMA -->
+  <section id="about" class="section container">
+    <div class="section-header reveal">
+      <span class="section-tag">// PROFIL & FOTO BERSAMA</span>
+      <h2 class="section-title">Tentang <span class="text-accent">TKJ THREE</span></h2>
+    </div>
+
+    <div class="about-grid">
+      <!-- Kartu Foto Bersama Utama -->
+      <div class="glass-card photo-card reveal">
+        <div class="photo-frame">
+          <!-- Ganti src dengan foto bersama kelas Anda, misal: src="foto-bersama-1.jpg" -->
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="Foto Bersama TKJ THREE" />
+          <div class="photo-overlay">
+            <div class="photo-meta">
+              <span class="badge-mini">FULL SQUAD • 35 SISWA</span>
+              <h3>Keluarga Besar TKJ THREE</h3>
+              <p><i data-lucide="map-pin" width="14" height="14"></i> Lab Komputer & Jaringan • SMK Negeri Teknologi</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Sekolah, Pengalaman & Statistik -->
+      <div class="about-details reveal">
+        <div class="glass-card info-box">
+          <div class="info-header">
+            <div class="icon-box"><i data-lucide="school" width="22" height="22"></i></div>
+            <div>
+              <h3>SMK Negeri 1 Teknologi</h3>
+              <p class="text-accent">Teknik Komputer dan Jaringan (TKJ 3)</p>
+            </div>
+          </div>
+          <p class="info-text">
+            Kami adalah 35 siswa yang bersatu dalam satu frekuensi di bidang infrastruktur jaringan, administrasi server Linux, cloud computing, dan keamanan siber. Selalu solid di dalam maupun di luar lab.
+          </p>
+        </div>
+
+        <div class="glass-card info-box">
+          <div class="info-header">
+            <div class="icon-box"><i data-lucide="cpu" width="22" height="22"></i></div>
+            <div>
+              <h3>Pengalaman & Fokus Praktik</h3>
+              <p class="text-accent">Hands-on Lab & Industry Ready</p>
+            </div>
+          </div>
+          <p class="info-text">
+            Terbiasa menangani instalasi jaringan lokal (LAN/WLAN), splicing fiber optik, konfigurasi MikroTik & Cisco, manajemen bandwidth, serta perakitan PC secara kolaboratif.
+          </p>
+        </div>
+
+        <!-- Statistik Kelas -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <i data-lucide="users" width="20" height="20" class="text-accent"></i>
+            <h4>35</h4>
+            <span>Siswa Solid</span>
+          </div>
+          <div class="stat-card">
+            <i data-lucide="award" width="20" height="20" class="text-accent"></i>
+            <h4>14+</h4>
+            <span>Prestasi</span>
+          </div>
+          <div class="stat-card">
+            <i data-lucide="shield-check" width="20" height="20" class="text-accent"></i>
+            <h4>28</h4>
+            <span>Sertifikat</span>
+          </div>
+          <div class="stat-card">
+            <i data-lucide="cable" width="20" height="20" class="text-accent"></i>
+            <h4>100%</h4>
+            <span>Koneksi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Galeri Momen Foto Bersama Tambahan -->
+    <div class="group-gallery-wrapper reveal">
+      <h3 class="sub-heading"><i data-lucide="camera" width="20" height="20" class="text-accent"></i> Momen Kebersamaan TKJ THREE</h3>
+      <div class="group-gallery-grid">
+        <div class="glass-card group-photo-item" onclick="openPhotoModal('Praktik Instalasi Jaringan Bersama', 'Dokumentasi praktik crimping kabel UTP dan konfigurasi switch di Lab TKJ.', 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80')">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="Praktik Lab Bersama" />
+          <div class="group-photo-caption">
+            <span>LAB SESSION</span>
+            <h4>Praktik Jaringan Bersama</h4>
+          </div>
+        </div>
+
+        <div class="glass-card group-photo-item" onclick="openPhotoModal('Kunjungan Industri & Data Center', 'Foto bersama seluruh 35 siswa TKJ THREE saat kunjungan ke pusat infrastruktur internet.', 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80')">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80" alt="Kunjungan Industri" />
+          <div class="group-photo-caption">
+            <span>STUDY TOUR</span>
+            <h4>Kunjungan Industri IT</h4>
+          </div>
+        </div>
+
+        <div class="glass-card group-photo-item" onclick="openPhotoModal('Classmeeting & Hari Guru', 'Kebersamaan di luar jam pelajaran dengan seragam kebanggaan kelas TKJ THREE.', 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80')">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=80" alt="Classmeeting TKJ 3" />
+          <div class="group-photo-caption">
+            <span>SOLIDARITY</span>
+            <h4>Classmeeting & Kebersamaan</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANGGOTA KELAS (35 SISWA) SECTION -->
+  <section id="anggota" class="section container">
+    <div class="section-header reveal">
+      <span class="section-tag">// SPACE CREW ROSTER</span>
+      <h2 class="section-title">35 Anggota <span class="text-accent">TKJ THREE</span></h2>
+      <p class="section-subtitle">Seluruh awak kapal yang menggerakkan solidaritas kelas TKJ 3.</p>
+    </div>
+
+    <!-- Filter & Pencarian Anggota -->
+    <div class="members-toolbar reveal">
+      <div class="search-box">
+        <i data-lucide="search" width="18" height="18"></i>
+        <input type="text" id="member-search" placeholder="Cari nama anggota atau jabatan..." />
+      </div>
+      <div class="member-count-badge">
+        <i data-lucide="users" width="16" height="16"></i>
+        <span id="member-counter">Menampilkan 35 dari 35 Anggota</span>
+      </div>
+    </div>
+
+    <!-- Grid 35 Anggota (Di-render otomatis oleh script.js) -->
+    <div id="members-grid" class="members-grid reveal"></div>
+  </section>
+
+  <!-- KELAS TKJ THREE (TABS SECTION) -->
+  <section id="kelas" class="section container">
+    <div class="section-header reveal">
+      <span class="section-tag">// REKAM JEJAK & PENCAPAIAN</span>
+      <h2 class="section-title">Galeri <span class="text-accent">Kelas TKJ THREE</span></h2>
+    </div>
+
+    <!-- Tab Buttons -->
+    <div class="tabs-wrapper reveal">
+      <div class="tabs-nav">
+        <button class="tab-btn active" data-tab="prestasi">
+          <i data-lucide="trophy" width="16" height="16"></i>
+          Prestasi
+        </button>
+        <button class="tab-btn" data-tab="certificates">
+          <i data-lucide="file-badge" width="16" height="16"></i>
+          Certificates
+        </button>
+        <button class="tab-btn" data-tab="pengalaman">
+          <i data-lucide="compass" width="16" height="16"></i>
+          Pengalaman
+        </button>
+      </div>
+    </div>
+
+    <!-- Tab Content: Prestasi -->
+    <div id="tab-prestasi" class="tab-content active">
+      <div class="cards-grid">
+        <div class="glass-card item-card">
+          <div class="card-top">
+            <span class="year-badge">2025</span>
+            <i data-lucide="trophy" class="text-accent"></i>
+          </div>
+          <h3>Juara 1 LKS IT Network Systems</h3>
+          <p class="card-sub">Tingkat Kota / Kabupaten</p>
+          <p class="card-desc">Meraih medali emas dalam konfigurasi server Linux, routing BGP/OSPF, dan keamanan jaringan skala enterprise.</p>
+        </div>
+
+        <div class="glass-card item-card">
+          <div class="card-top">
+            <span class="year-badge">2025</span>
+            <i data-lucide="medal" class="text-accent"></i>
+          </div>
+          <h3>Juara 2 Cyber Security CTF</h3>
+          <p class="card-sub">Kompetisi Pelajar Nasional</p>
+          <p class="card-desc">Tim perwakilan TKJ 3 berhasil menembus babak final dan mengamankan posisi runner-up dalam kategori network forensics.</p>
+        </div>
+
+        <div class="glass-card item-card">
+          <div class="card-top">
+            <span class="year-badge">2024</span>
+            <i data-lucide="star" class="text-accent"></i>
+          </div>
+          <h3>Best Class Classmeeting & E-Sport</h3>
+          <p class="card-sub">Pekan Olahraga & Seni Sekolah</p>
+          <p class="card-desc">Menyabet gelar juara umum turnamen antar kelas sekaligus penghargaan kelas terkompak dan terbersih.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab Content: Certificates -->
+    <div id="tab-certificates" class="tab-content">
+      <div class="cards-grid">
+        <div class="glass-card item-card cert-card" onclick="openModal('MTCNA (MikroTik Certified Network Associate)', 'MikroTik Latvia • 2025', 'Sertifikasi internasional standar industri untuk manajemen router, firewall, wireless, dan QoS menggunakan RouterOS.')">
+          <div class="card-top">
+            <span class="year-badge">INTERNASIONAL</span>
+            <i data-lucide="shield-check" class="text-accent"></i>
+          </div>
+          <h3>MTCNA Certified</h3>
+          <p class="card-sub">MikroTik Academy</p>
+          <p class="card-desc">Klik untuk melihat detail kredensial sertifikasi jaringan MikroTik siswa TKJ THREE.</p>
+          <span class="view-link">Lihat Detail <i data-lucide="arrow-up-right" width="14" height="14"></i></span>
+        </div>
+
+        <div class="glass-card item-card cert-card" onclick="openModal('CCNA: Introduction to Networks', 'Cisco Networking Academy • 2025', 'Penguasaan arsitektur jaringan modern, subnetting IPv4/IPv6, konfigurasi switch, dan protokol Ethernet.')">
+          <div class="card-top">
+            <span class="year-badge">CISCO</span>
+            <i data-lucide="award" class="text-accent"></i>
+          </div>
+          <h3>Cisco Networking Essentials</h3>
+          <p class="card-sub">Cisco NetAcad</p>
+          <p class="card-desc">Klik untuk melihat detail kelulusan modul fundamental jaringan komputer dari Cisco.</p>
+          <span class="view-link">Lihat Detail <i data-lucide="arrow-up-right" width="14" height="14"></i></span>
+        </div>
+
+        <div class="glass-card item-card cert-card" onclick="openModal('Junior Network Administrator', 'BNSP Indonesia • 2025', 'Sertifikasi kompetensi nasional yang memvalidasi keahlian instalasi kabel fiber optik dan administrasi jaringan.')">
+          <div class="card-top">
+            <span class="year-badge">BNSP</span>
+            <i data-lucide="check-circle-2" class="text-accent"></i>
+          </div>
+          <h3>Junior Network Admin</h3>
+          <p class="card-sub">LSP Telematika / BNSP</p>
+          <p class="card-desc">Klik untuk melihat detail uji kompetensi keahlian berstandar nasional.</p>
+          <span class="view-link">Lihat Detail <i data-lucide="arrow-up-right" width="14" height="14"></i></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab Content: Pengalaman -->
+    <div id="tab-pengalaman" class="tab-content">
+      <div class="timeline-list">
+        <div class="glass-card timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="year-badge">PROJECT SEKOLAH</span>
+            <h3>Instalasi Jaringan Fiber Optik & Wi-Fi Gedung Baru</h3>
+            <p>Seluruh 35 siswa TKJ THREE berkolaborasi menarik jalur kabel FO, melakukan splicing, dan mengonfigurasi access point di 12 ruang kelas baru.</p>
+          </div>
+        </div>
+
+        <div class="glass-card timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="year-badge">KUNJUNGAN INDUSTRI</span>
+            <h3>Data Center & ISP Tour</h3>
+            <p>Mempelajari langsung manajemen server rack, sistem pendingin data center, dan peering jaringan backbone bersama engineer profesional.</p>
+          </div>
+        </div>
+
+        <div class="glass-card timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="year-badge">BAKTI TEKNOLOGI</span>
+            <h3>Service PC & Laptop Gratis untuk Warga Sekolah</h3>
+            <p>Mengadakan klinik IT terbuka untuk membantu optimasi sistem operasi, pembersihan hardware, dan instalasi perangkat lunak edukasi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK SECTION -->
+  <section id="kontak" class="section container">
+    <div class="section-header reveal">
+      <span class="section-tag">// TERHUBUNG DENGAN KAMI</span>
+      <h2 class="section-title">Kirim Sinyal ke <span class="text-accent">TKJ THREE</span></h2>
+    </div>
+
+    <div class="contact-grid reveal">
+      <!-- Info & Sosial Media -->
+      <div class="glass-card contact-info">
+        <h3>Mari Berkolaborasi!</h3>
+        <p>Punya pertanyaan seputar kegiatan kelas, ajakan sparring e-sport, atau kolaborasi proyek IT? Jangan ragu untuk mengirim pesan.</p>
+
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" class="social-item">
+            <div class="social-icon"><i data-lucide="instagram" width="20" height="20"></i></div>
+            <div>
+              <h4>Instagram Kelas</h4>
+              <span>@tkjthree.solid</span>
+            </div>
+          </a>
+
+          <a href="https://github.com" target="_blank" class="social-item">
+            <div class="social-icon"><i data-lucide="github" width="20" height="20"></i></div>
+            <div>
+              <h4>GitHub Repository</h4>
+              <span>github.com/tkj-three</span>
+            </div>
+          </a>
+
+          <a href="https://youtube.com" target="_blank" class="social-item">
+            <div class="social-icon"><i data-lucide="youtube" width="20" height="20"></i></div>
+            <div>
+              <h4>YouTube Vlog & Praktik</h4>
+              <span>TKJ THREE Official</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Form Kontak -->
+      <div class="glass-card contact-form-card">
+        <form id="contact-form">
+          <div class="form-group">
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" placeholder="Masukkan nama Anda..." required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email / Kontak</label>
+            <input type="email" id="email" placeholder="nama@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Pesan</label>
+            <textarea id="message" rows="4" placeholder="Tulis pesan untuk kelas TKJ THREE..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-full" id="submit-btn">
+            <i data-lucide="send" width="18" height="18"></i>
+            <span>Kirim Transmisi</span>
+          </button>
+          <p id="form-feedback" class="form-feedback"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 <span class="text-accent">TKJ THREE</span> — Kelas Solid (35 Anggota). Dibuat dengan semangat eksplorasi luar angkasa.</p>
+  </footer>
+
+  <!-- MODAL DETAIL (SERTIFIKAT / FOTO) -->
+  <div id="cert-modal" class="modal-backdrop" onclick="closeModal(event)">
+    <div class="modal-box glass-card">
+      <button class="modal-close" onclick="closeModalDirect()"><i data-lucide="x" width="20" height="20"></i></button>
+      <div id="modal-image-wrapper" class="modal-image-wrapper" style="display: none;">
+        <img id="modal-img" src="" alt="Preview Foto" />
+      </div>
+      <div id="modal-badge" class="modal-badge"><i data-lucide="award" width="28" height="28"></i></div>
+      <h3 id="modal-title">Judul</h3>
+      <p id="modal-issuer" class="text-accent">Subjudul</p>
+      <p id="modal-desc" class="modal-description">Deskripsi...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
