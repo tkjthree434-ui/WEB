@@ -93,7 +93,7 @@ const anggotaKelas = [
   { no: '11', nama: 'Frandanita Shifa Aulia', role: 'Anggota', ig: '@frandanita.shifa', ttl: 'Malang, 01 Januari 2010', umur: '16 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'foto/11.jpeg' },
   { no: '12', nama: 'Gizela Pradita', role: 'Anggota', ig: '@gizela.pradita', ttl: 'Malang, 21 April 2009', umur: '17 Tahun', alamat: 'Sumber Peteng, Kab. Malang', foto: 'foto/12.jpeg' },
   { no: '13', nama: 'Hafiz Zainul Akbar', role: 'Anggota', ig: '@hafiz.zainul', ttl: 'Malang, 11 Juli 2009', umur: '17 Tahun', alamat: 'Sumbersuko, Kab. Malang', foto: 'foto/13.jpeg' },
-  { no: '14', nama: 'M. Wildan', role: 'Wakil Ketua', ig: '@m.wildan', ttl: 'Malang, 12 Januari 2010', umur: '16 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'foto/14.jpeg' },
+  { no: '14', nama: 'M. Wildan', role: 'Wakil Ketua', ig: '@m.wildan', ttl: 'Malang, 12 Januari 2010', umur: '16 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'foto/14.jpg' },
   { no: '15', nama: 'Melfin Haikal', role: 'Anggota', ig: '@melfin.haikal', ttl: 'Malang, 17 Februari 2010', umur: '16 Tahun', alamat: 'Sumberayu, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Melfin' },
   { no: '16', nama: 'Moch Denis Nur', role: 'Anggota', ig: '@moch.denis', ttl: 'Malang, 02 Februari 2008', umur: '17 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'foto/16.jpeg' },
   { no: '17', nama: 'M. Cassanova', role: 'Anggota', ig: '@m.cassanova', ttl: 'Malang, 05 Maret 2009', umur: '17 Tahun', alamat: 'Taman Kuncaran, Kab. Malang', foto: 'foto/17.jpeg' },
