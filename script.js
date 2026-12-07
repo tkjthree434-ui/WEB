@@ -213,9 +213,16 @@ const modalImgWrapper = document.getElementById('modal-image-wrapper');
 const modalImg = document.getElementById('modal-img');
 const modalBadge = document.getElementById('modal-badge');
 
-function openModal(title, issuer, desc) {
-  modalImgWrapper.style.display = 'none';
-  modalBadge.style.display = 'flex';
+function openModal(title, issuer, desc, imgSrc = '') {
+  if (imgSrc) {
+    modalBadge.style.display = 'none';
+    modalImgWrapper.style.display = 'block';
+    modalImg.src = imgSrc;
+  } else {
+    modalImgWrapper.style.display = 'none';
+    modalBadge.style.display = 'flex';
+  }
+
   document.getElementById('modal-title').textContent = title;
   document.getElementById('modal-issuer').textContent = issuer;
   document.getElementById('modal-desc').textContent = desc;
@@ -272,17 +279,46 @@ function closeProfileModalDirect() {
   profileModal.classList.remove('open');
 }
 
-// ==================== 8. FORM KONTAK ====================
+// ==================== 8. FORM KONTAK (TERHUBUNG KE GOOGLE SHEETS) ====================
+const scriptURL = 'https://script.google.com/macros/s/AKfycbxxkq1As7TBfNee21berj1FUXjf0IPtzXZSpdrc30bqZYdYVzLIGZ0tIT47DoImr5T1/exec'; // Ganti dengan URL /exec dari Langkah 3
 const contactForm = document.getElementById('contact-form');
 const feedbackEl = document.getElementById('form-feedback');
+const submitBtn = document.getElementById('submit-btn');
 
 contactForm.addEventListener('submit', (e) => {
   e.preventDefault();
-  const name = document.getElementById('name').value;
-  feedbackEl.textContent = `Transmisi berhasil dikirim! Terima kasih, ${name}.`;
-  contactForm.reset();
 
-  setTimeout(() => {
-    feedbackEl.textContent = '';
-  }, 4500);
+  const nama = document.getElementById('name').value;
+  const email = document.getElementById('email').value;
+  const pesan = document.getElementById('message').value;
+
+  // Ubah tampilan tombol saat sedang mengirim
+  const originalBtnHTML = submitBtn.innerHTML;
+  submitBtn.disabled = true;
+  submitBtn.innerHTML = '<span>Mengirim Transmisi...</span>';
+  feedbackEl.textContent = '';
+
+  const formData = new FormData();
+  formData.append('nama', nama);
+  formData.append('email', email);
+  formData.append('pesan', pesan);
+
+  fetch(scriptURL, { method: 'POST', body: formData })
+    .then((response) => {
+      feedbackEl.style.color = '#34d399';
+      feedbackEl.textContent = `Transmisi berhasil masuk ke database! Terima kasih, ${nama}.`;
+      contactForm.reset();
+    })
+    .catch((error) => {
+      feedbackEl.style.color = '#f87171';
+      feedbackEl.textContent = 'Gagal mengirim sinyal. Periksa koneksi internet atau URL script.';
+      console.error('Error:', error);
+    })
+    .finally(() => {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalBtnHTML;
+      setTimeout(() => {
+        feedbackEl.textContent = '';
+      }, 5000);
+    });
 });
