@@ -99,7 +99,7 @@ const anggotaKelas = [
   { no: '17', nama: 'M. Cassanova', role: 'Anggota', ig: '@m.cassanova', ttl: 'Malang, 05 Maret 2009', umur: '17 Tahun', alamat: 'Taman Kuncaran, Kab. Malang', foto: 'foto/17.jpeg' },
   { no: '18', nama: 'M. Seril Rosdiono', role: 'Anggota', ig: '@m.seril', ttl: 'Malang, 25 Februari 2010', umur: '16 Tahun', alamat: 'Srimulyo, Kab. Malang', foto: 'foto/18.jpeg' },
   { no: '19', nama: 'Nadin Laura Andini', role: 'Anggota', ig: '@nadin.laura', ttl: 'Malang, 29 Mei 2009', umur: '17 Tahun', alamat: 'Srimulyo, Kab. Malang', foto: 'foto/19.jpeg' },
-  { no: '20', nama: 'Nia Rosada', role: 'Anggota', ig: '@nia.rosada', ttl: 'Malang, 20 Desember 2009', umur: '17 Tahun', alamat: 'Lambangkuning, Kab. Malang', foto：'https://api.dicebear.com/9.x/avataaars/svg?seed=Nia' },
+  { no: '20', nama: 'Nia Rosada', role: 'Anggota', ig: '@nia.rosada', ttl: 'Malang, 20 Desember 2009', umur: '17 Tahun', alamat: 'Lambangkuning, Kab. Malang', foto: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Nia' },
   { no: '21', nama: 'Nisa Ulkarima', role: 'Anggota', ig: '@nisa.ulkarima', ttl: 'Malang, 11 Oktober 2009', umur: '17 Tahun', alamat: 'Dampit, Kab. Malang', foto: 'foto/21.jpeg' },
   { no: '22', nama: 'Putri Ayunda Asti', role: 'Bendahara', ig: '@putri.ayunda', ttl: 'Malang, 03 September 2010', umur: '16 Tahun', alamat: 'Baturetno, Kab. Malang', foto: 'foto/22.jpeg' },
   { no: '23', nama: 'Rani Rahmadhani', role: 'Anggota', ig: '@rani.rahmadhani', ttl: 'Malang, 19 September 2009', umur: '17 Tahun', alamat: 'Tirtoyudo, Kab. Malang', foto: 'foto/23.jpeg' },
