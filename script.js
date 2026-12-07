@@ -280,7 +280,7 @@ function closeProfileModalDirect() {
 }
 
 // ==================== 8. FORM KONTAK (TERHUBUNG KE GOOGLE SHEETS) ====================
-const scriptURL = 'https://script.google.com/macros/s/AKfycbxxkq1As7TBfNee21berj1FUXjf0IPtzXZSpdrc30bqZYdYVzLIGZ0tIT47DoImr5T1/exec'; // Ganti dengan URL /exec dari Langkah 3
+const scriptURL = 'https://script.google.com/macros/s/AKfycbyVmGq7QoIVxOaH495U93o4JTNTDzPtMXUnOoWlDfP4CYKgnMZgqUANxNVHMD3zrRAM/exec'; // Ganti dengan URL /exec dari Langkah 3
 const contactForm = document.getElementById('contact-form');
 const feedbackEl = document.getElementById('form-feedback');
 const submitBtn = document.getElementById('submit-btn');
