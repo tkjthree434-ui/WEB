@@ -4,7 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TKJ THREE - Kelas Solid | Space Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/components.css" />
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,25 +68,19 @@
           Lihat 35 Anggota
         </a>
         <a href="#kelas" class="btn btn-secondary">
-          Prestasi & Galeri
+          Sertifikat & Galeri
           <i data-lucide="chevron-right" width="18" height="18"></i>
         </a>
       </div>
     </div>
 
-    <!-- Ilustrasi Orbit Planet & Satelit -->
+    <!-- Wadah Kanvas 3D Interaktif -->
     <div class="hero-visual reveal">
-      <div class="orbit-container">
-        <div class="orbit-ring ring-outer">
-          <div class="satellite sat-1"><i data-lucide="wifi" width="16" height="16"></i></div>
-        </div>
-        <div class="orbit-ring ring-inner">
-          <div class="satellite sat-2"><i data-lucide="server" width="16" height="16"></i></div>
-        </div>
-        <div class="planet-core">
-          <i data-lucide="globe" width="64" height="64" class="planet-icon"></i>
-          <span class="planet-label">TKJ-03</span>
-          <span class="planet-sub">103.182.0.84</span>
+      <div class="planet-3d-wrapper">
+        <div id="hero-3d-canvas" title="Geser untuk memutar planet 3D"></div>
+        <div class="planet-hud-badge">
+          <span class="hud-title">TKJ-03</span>
+          <span class="hud-ip">103.182.0.84</span>
         </div>
       </div>
     </div>
@@ -171,7 +167,7 @@
       <h3 class="sub-heading"><i data-lucide="camera" width="20" height="20" class="text-accent"></i> Momen Kebersamaan TKJ THREE</h3>
       <div class="group-gallery-grid">
         <div class="glass-card group-photo-item" onclick="openPhotoModal('Praktik Instalasi Jaringan Bersama', 'Dokumentasi praktik crimping kabel UTP dan konfigurasi switch di Lab TKJ.', 'foto/foto-1.jpeg')">
-          <img src="foto/foto-1.jpeg" alt="Praktik Lab Bersama" />
+          <img src="foto/foto-1.jpeg" alt="Praktik Lab Bersama" loading="lazy" />
           <div class="group-photo-caption">
             <span>Hari Arema</span>
             <h4>Perayaan hari Arema Bersama</h4>
@@ -179,18 +175,18 @@
         </div>
 
         <div class="glass-card group-photo-item" onclick="openPhotoModal('Kunjungan Industri & Data Center', 'Foto bersama seluruh 35 siswa TKJ THREE saat kunjungan ke pusat infrastruktur internet.', 'foto/foto-2.jpeg')">
-          <img src="foto/foto-2.jpeg" alt="Kunjungan Industri" />
+          <img src="foto/foto-2.jpeg" alt="Kunjungan Industri" loading="lazy" />
           <div class="group-photo-caption">
-            <span>Hari raya idul adha</span>
-            <h4>Foto Kegiatan Hari Raya</h4>
+            <span>isra miraj</span>
+            <h4>Foto Bersama Setalah Doa Bersama</h4>
           </div>
         </div>
 
         <div class="glass-card group-photo-item" onclick="openPhotoModal('Classmeeting & Hari Guru', 'Kebersamaan di luar jam pelajaran dengan seragam kebanggaan kelas TKJ THREE.', 'foto/foto-3.jpeg')">
-          <img src="foto/foto-3.jpeg" alt="Classmeeting TKJ 3" />
+          <img src="foto/foto-3.jpeg" alt="Classmeeting TKJ 3" loading="lazy" />
           <div class="group-photo-caption">
-            <span>Hari guru</span>
-            <h4>Foto Kebersamaan</h4>
+            <span>SOLIDARITY</span>
+            <h4>Classmeeting & Kebersamaan</h4>
           </div>
         </div>
       </div>
@@ -210,7 +206,6 @@
       <div class="glass-card walas-card" onclick="openWalasModal()">
         <span class="walas-badge"><i data-lucide="shield" width="14" height="14"></i> COMMANDER / WALI KELAS</span>
         <div class="walas-avatar">
-          <!-- Ganti src foto walas sesuai kebutuhan -->
           <img id="walas-img" src="https://api.dicebear.com/9.x/avataaars/svg?seed=WaliKelasTKJ3" alt="Wali Kelas TKJ THREE" />
         </div>
         <h3 id="walas-name">Bapak/Ibu Wali Kelas, S.Kom</h3>
@@ -232,11 +227,11 @@
       </div>
     </div>
 
-    <!-- Grid 35 Anggota (Di-render otomatis oleh script.js) -->
+    <!-- Grid 35 Anggota (Di-render otomatis oleh js/ui.js) -->
     <div id="members-grid" class="members-grid reveal"></div>
   </section>
 
-  <!-- KELAS TKJ THREE (TABS SECTION) -->
+  <!-- KELAS TKJ THREE (TABS SECTION - HANYA CERTIFICATES & PENGALAMAN) -->
   <section id="kelas" class="section container">
     <div class="section-header reveal">
       <span class="section-tag">// REKAM JEJAK & PENCAPAIAN</span>
@@ -246,11 +241,7 @@
     <!-- Tab Buttons -->
     <div class="tabs-wrapper reveal">
       <div class="tabs-nav">
-        <button class="tab-btn active" data-tab="prestasi">
-          <i data-lucide="trophy" width="16" height="16"></i>
-          Prestasi
-        </button>
-        <button class="tab-btn" data-tab="certificates">
+        <button class="tab-btn active" data-tab="certificates">
           <i data-lucide="file-badge" width="16" height="16"></i>
           Certificates
         </button>
@@ -261,48 +252,13 @@
       </div>
     </div>
 
-    <!-- Tab Content: Prestasi -->
-    <div id="tab-prestasi" class="tab-content active">
-      <div class="cards-grid">
-        <div class="glass-card item-card">
-          <div class="card-top">
-            <span class="year-badge">2025</span>
-            <i data-lucide="trophy" class="text-accent"></i>
-          </div>
-          <h3>Juara 1 LKS IT Network Systems</h3>
-          <p class="card-sub">Tingkat Kota / Kabupaten</p>
-          <p class="card-desc">Meraih medali emas dalam konfigurasi server Linux, routing BGP/OSPF, dan keamanan jaringan skala enterprise.</p>
-        </div>
-
-        <div class="glass-card item-card">
-          <div class="card-top">
-            <span class="year-badge">2025</span>
-            <i data-lucide="medal" class="text-accent"></i>
-          </div>
-          <h3>Juara 2 Cyber Security CTF</h3>
-          <p class="card-sub">Kompetisi Pelajar Nasional</p>
-          <p class="card-desc">Tim perwakilan TKJ 3 berhasil menembus babak final dan mengamankan posisi runner-up dalam kategori network forensics.</p>
-        </div>
-
-        <div class="glass-card item-card">
-          <div class="card-top">
-            <span class="year-badge">2024</span>
-            <i data-lucide="star" class="text-accent"></i>
-          </div>
-          <h3>Best Class Classmeeting & E-Sport</h3>
-          <p class="card-sub">Pekan Olahraga & Seni Sekolah</p>
-          <p class="card-desc">Menyabet gelar juara umum turnamen antar kelas sekaligus penghargaan kelas terkompak dan terbersih.</p>
-        </div>
-      </div>
-    </div>
-
-<!-- Tab Content: Certificates -->
-    <div id="tab-certificates" class="tab-content">
+    <!-- Tab Content: Certificates (Auto-Scroll Horizontal) -->
+    <div id="tab-certificates" class="tab-content active">
       <div class="cards-grid">
         <!-- Sertifikat 1 -->
         <div class="glass-card item-card cert-card" onclick="openModal('MTCNA (MikroTik Certified Network Associate)', 'MikroTik Latvia • 2025', 'Sertifikasi internasional standar industri untuk manajemen router, firewall, wireless, dan QoS menggunakan RouterOS.', 'foto sertifikat/foto 1.jpeg')">
           <div class="cert-thumb">
-            <img src="foto sertifikat/foto 1.jpeg" alt="Sertifikat MTCNA" />
+            <img src="foto sertifikat/foto 1.jpeg" alt="Sertifikat 1" loading="lazy" />
           </div>
           <div class="card-top">
             <span class="year-badge">INTERNASIONAL</span>
@@ -315,65 +271,64 @@
         </div>
 
         <!-- Sertifikat 2 -->
-        <div class="glass-card item-card cert-card" onclick="openModal('CCNA: Introduction to Networks', 'Cisco Networking Academy • 2025', 'Penguasaan arsitektur jaringan modern, subnetting IPv4/IPv6, konfigurasi switch, dan protokol Ethernet.', 'foto sertifikat/foto 2.png')">
+        <div class="glass-card item-card cert-card" onclick="openModal('Selamat Atas Kelulusan M. Wildan', 'Linux Fundamental • 2026', 'Kompetensi dasar administrasi sistem Linux, penggunaan terminal, manajemen direktori, dan konfigurasi layanan dasar server.', 'foto sertifikat/foto 2.png')">
           <div class="cert-thumb">
-            <img src="foto sertifikat/foto 2.png" alt="Sertifikat Cisco" />
+            <img src="foto sertifikat/foto 2.png" alt="Sertifikat 2" loading="lazy" />
           </div>
           <div class="card-top">
-            <span class="year-badge">CISCO</span>
+            <span class="year-badge">LINUX</span>
             <i data-lucide="award" class="text-accent"></i>
           </div>
-          <h3>Cisco Networking Essentials</h3>
-          <p class="card-sub">Cisco NetAcad</p>
-          <p class="card-desc">Klik untuk melihat detail kelulusan modul fundamental jaringan komputer dari Cisco.</p>
+          <h3>Linux Fundamental</h3>
+          <p class="card-sub">Aguna course</p>
+          <p class="card-desc">Klik untuk melihat detail kelulusan linux fundamental.</p>
           <span class="view-link">Lihat Detail <i data-lucide="arrow-up-right" width="14" height="14"></i></span>
         </div>
 
         <!-- Sertifikat 3 -->
-        <div class="glass-card item-card cert-card" onclick="openModal('Junior Network Administrator', 'BNSP Indonesia • 2025', 'Sertifikasi kompetensi nasional yang memvalidasi keahlian instalasi kabel fiber optik dan administrasi jaringan.', 'foto sertifikat/foto 3.png')">
+        <div class="glass-card item-card cert-card" onclick="openModal('Selamat Atas Kelulusan M. Wildan', 'Dicoding Indonesia • 2026', 'Sertifikat kelulusan yang memvalidasi pemahaman konsep spec-driven development dan penerapan alur kerja pengembangan perangkat lunak menggunakan Kiro.', 'foto sertifikat/foto 3.png')">
           <div class="cert-thumb">
-            <img src="foto sertifikat/foto 3.png" alt="Sertifikat BNSP" />
+            <img src="foto sertifikat/foto 3.png" alt="Sertifikat 3" loading="lazy" />
           </div>
           <div class="card-top">
-            <span class="year-badge">BNSP</span>
+            <span class="year-badge">Dicoding</span>
             <i data-lucide="check-circle-2" class="text-accent"></i>
           </div>
-          <h3>Junior Network Admin</h3>
-          <p class="card-sub">LSP Telematika / BNSP</p>
-          <p class="card-desc">Klik untuk melihat detail uji kompetensi keahlian berstandar nasional.</p>
+          <h3>Spec-Driven Development dengan Kiro</h3>
+          <p class="card-sub">Dicoding Academy</p>
+          <p class="card-desc">Klik untuk melihat detail sertifikat kelulusan kelas pengembangan berbasis spesifikasi.</p>
           <span class="view-link">Lihat Detail <i data-lucide="arrow-up-right" width="14" height="14"></i></span>
         </div>
 
-            <!-- Sertifikat Baru -->
-        <div class="glass-card item-card cert-card" onclick="openModal('Judul Sertifikat Baru', 'Penyelenggara • 2026', 'Deskripsi singkat sertifikat.', 'foto/sertifikat-4.jpeg')">
-        <div class="cert-thumb">
-        <img src="foto/sertifikat-4.jpeg" alt="Sertifikat 4" />
-          </div>
-       <div class="card-top">
-        <span class="year-badge">2026</span>
-        <i data-lucide="award" class="text-accent"></i>
-           </div>
-        <h3>Judul Sertifikat Baru</h3>
-        <p class="card-sub">Nama Penyelenggara</p>
-        <p class="card-desc">Deskripsi singkat mengenai sertifikat ini.</p>
-         <span class="view-link">Lihat Detail <i data-lucide="arrow-up-right" width="14" height="14"></i></span>
-        </div>
-
-                <!-- Sertifikat 5 -->
-        <div class="glass-card item-card cert-card" onclick="openModal('Junior Network Administrator', 'BNSP Indonesia • 2025', 'Sertifikasi kompetensi nasional yang memvalidasi keahlian instalasi kabel fiber optik dan administrasi jaringan.', 'foto sertifikat/foto .png')">
+        <!-- Sertifikat 4 -->
+        <div class="glass-card item-card cert-card" onclick="openModal('Selamat Atas Kelulusan Fathur', 'Dicoding Indonesia • 2026', 'Sertifikat kelulusan yang memvalidasi pemahaman konsep spec-driven development dan penerapan alur kerja pengembangan perangkat lunak menggunakan Kiro.', 'foto sertifikat/foto 4.jpeg')">
           <div class="cert-thumb">
-            <img src="foto sertifikat/foto .png" alt="Sertifikat BNSP" />
+            <img src="foto sertifikat/foto 4.jpeg" alt="Sertifikat 4" loading="lazy" />
           </div>
           <div class="card-top">
-            <span class="year-badge">BNSP</span>
-            <i data-lucide="check-circle-2" class="text-accent"></i>
+            <span class="year-badge">Dicoding</span>
+            <i data-lucide="award" class="text-accent"></i>
           </div>
-          <h3>Junior Network Admin</h3>
-          <p class="card-sub">LSP Telematika / BNSP</p>
-          <p class="card-desc">Klik untuk melihat detail uji kompetensi keahlian berstandar nasional.</p>
+          <h3>Spec-Driven Development dengan Kiro</h3>
+          <p class="card-sub">Dicoding Academy</p>
+          <p class="card-desc">Klik untuk melihat detail sertifikat kelulusan kelas pengembangan berbasis spesifikasi.</p>
           <span class="view-link">Lihat Detail <i data-lucide="arrow-up-right" width="14" height="14"></i></span>
         </div>
 
+        <!-- Sertifikat 5 -->
+        <div class="glass-card item-card cert-card" onclick="openModal('Juara 1 LKS Cloud Computing', 'LKS DIKMEN Kabupaten Malang • 2026', 'Piagam penghargaan atas prestasi meraih Juara 1 dalam ajang Lomba Kompetensi Siswa (LKS) DIKMEN tingkat Kabupaten Malang pada bidang lomba Cloud Computing.', 'foto sertifikat/foto 5.jpeg')">
+          <div class="cert-thumb">
+            <img src="foto sertifikat/foto 5.jpeg" alt="Sertifikat 5" loading="lazy" />
+          </div>
+          <div class="card-top">
+            <span class="year-badge">Prestasi LKS</span>
+            <i data-lucide="award" class="text-accent"></i>
+          </div>
+          <h3>Juara 1 Cloud Computing</h3>
+          <p class="card-sub">LKS DIKMEN Kab. Malang • 2026</p>
+          <p class="card-desc">Klik untuk melihat detail piagam penghargaan Juara 1 LKS DIKMEN Kabupaten Malang bidang Cloud Computing.</p>
+          <span class="view-link">Lihat Detail <i data-lucide="arrow-up-right" width="14" height="14"></i></span>
+        </div>
       </div>
     </div>
 
@@ -546,6 +501,14 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <!-- Three.js & Hero 3D -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/hero3d.js"></script>
+
+  <!-- Script Proyek -->
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/modal-and-scroll.js"></script>
+  <script src="js/contact.js"></script>
 </body>
 </html>
